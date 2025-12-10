@@ -1,3 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+
 # ---> VisualStudioCode
 .settings
 
@@ -48,4 +54,3 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
-
