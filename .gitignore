@@ -1,4 +1,5 @@
 # ---> VisualStudioCode
+node_modules
 .settings
 
 
